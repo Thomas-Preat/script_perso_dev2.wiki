@@ -12,3 +12,4 @@ Objectif : Permettre l'importation de fichiers CSV contenant des données sur le
     Temporel : Le processus d'importation est réalisé en quelques secondes, en fonction de la taille des fichiers.
 
 Commande :
+python main.py --import_files products.csv
