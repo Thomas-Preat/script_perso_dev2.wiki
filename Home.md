@@ -81,7 +81,7 @@ Objectif : Permettre la suppression d'articles spécifiques de l'inventaire en u
 
 `python main.py --delete 3`
 
-# 4. Objectif : Ajouter de nouveaux produits à la base de données.
+# 6. Objectif : Ajouter de nouveaux produits à la base de données.
 
 * Spécifique : L'utilisateur peut ajouter de nouveaux produits à la base de données en fournissant des informations comme le nom, la quantité, le prix et la catégorie.
 * Mesurable : Les produits ajoutés doivent être enregistrés dans la base de données et leur présence vérifiée par une requête de recherche.
