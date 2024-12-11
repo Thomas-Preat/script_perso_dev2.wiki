@@ -28,3 +28,18 @@ Objectif : Permettre à l'utilisateur de consulter l'intégralité de l'inventai
 Commande :
 
 python main.py --view
+
+
+3. Recherche d'articles par critère
+
+Objectif : Permettre la recherche d'articles spécifiques dans l'inventaire selon des critères tels que le nom, la catégorie ou le prix.
+
+* Spécifique : L'utilisateur peut rechercher par nom, catégorie, ou prix des produits.
+* Mesurable : Les résultats de la recherche doivent être précis et refléter les critères spécifiés.
+* Ambitieux : La recherche doit fonctionner rapidement et être flexible.
+* Réaliste : Le programme utilise des filtres sur les champs de la base de données pour une recherche efficace.
+*     Temporel : Le résultat de la recherche est généré instantanément pour des critères simples.
+
+Commande :
+
+python main.py --search "name:Apple"
