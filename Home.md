@@ -30,7 +30,7 @@ Commande :
 python main.py --view
 
 
-3. Recherche d'articles par critère
+# 3. Recherche d'articles par critère
 
 Objectif : Permettre la recherche d'articles spécifiques dans l'inventaire selon des critères tels que le nom, la catégorie ou le prix.
 
@@ -38,8 +38,38 @@ Objectif : Permettre la recherche d'articles spécifiques dans l'inventaire selo
 * Mesurable : Les résultats de la recherche doivent être précis et refléter les critères spécifiés.
 * Ambitieux : La recherche doit fonctionner rapidement et être flexible.
 * Réaliste : Le programme utilise des filtres sur les champs de la base de données pour une recherche efficace.
-*     Temporel : Le résultat de la recherche est généré instantanément pour des critères simples.
+* Temporel : Le résultat de la recherche est généré instantanément pour des critères simples.
 
 Commande :
 
 python main.py --search "name:Apple"
+
+
+# 4. Génération d'un rapport récapitulatif
+
+Objectif : Générer un rapport exportable (au format CSV) contenant un résumé des données d'inventaire par catégorie, y compris la quantité totale, le nombre d'articles et la valeur totale des produits.
+
+* Spécifique : L'utilisateur peut générer un rapport regroupant l'inventaire par catégorie.
+* Mesurable : Le rapport contient les données agrégées pour chaque catégorie.
+* Ambitieux : Le rapport permet à l'utilisateur de visualiser rapidement l'état global de l'inventaire.
+* Réaliste : Le programme génère le rapport en utilisant des requêtes SQL de regroupement pour extraire les informations nécessaires.
+* Temporel : Le rapport est généré en quelques secondes.
+
+Commande :
+
+python main.py --report
+
+
+# 5. Suppression d'un article par ID
+
+Objectif : Permettre la suppression d'articles spécifiques de l'inventaire en utilisant l'ID de l'article.
+
+* Spécifique : L'utilisateur peut supprimer un article en spécifiant son ID unique.
+* Mesurable : Le programme doit supprimer l'article de l'inventaire et afficher un message de confirmation.
+* Ambitieux : Cette fonctionnalité garantit un contrôle précis sur l'inventaire, permettant de retirer des produits obsolètes ou erronés.
+* Réaliste : Le système utilise des requêtes SQL basiques pour supprimer les enregistrements de la base de données.
+* Temporel : La suppression se fait en quelques secondes.
+
+Commande :
+
+python main.py --delete 3
