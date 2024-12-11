@@ -46,6 +46,8 @@ Objectif : Permettre la recherche d'articles spécifiques dans l'inventaire selo
 ### Commande :
 
 `python main.py --search "name:Apple"`
+ou encore
+`python main.py --search "name:Apple" "category:Fruit"`
 
 
 # 4. Génération d'un rapport récapitulatif
