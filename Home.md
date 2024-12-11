@@ -11,7 +11,7 @@ Objectif : Permettre l'importation de fichiers CSV contenant des données sur le
 * Réaliste : Le format attendu du fichier CSV est standardisé, ce qui simplifie l'importation.
 * Temporel : Le processus d'importation est réalisé en quelques secondes, en fonction de la taille des fichiers.
 
-Commande :
+### Commande :
 
 `python main.py --import_files products.csv`
 
@@ -26,7 +26,7 @@ Objectif : Permettre à l'utilisateur de consulter l'intégralité de l'inventai
 * Réaliste : Le programme utilise des requêtes SQL simples pour récupérer et afficher les données.
 * Temporel : L'affichage de l'inventaire se fait en moins de 2 secondes pour une taille d'inventaire raisonnable.
 
-Commande :
+### Commande :
 
 `python main.py --view`
 
@@ -41,7 +41,7 @@ Objectif : Permettre la recherche d'articles spécifiques dans l'inventaire selo
 * Réaliste : Le programme utilise des filtres sur les champs de la base de données pour une recherche efficace.
 * Temporel : Le résultat de la recherche est généré instantanément pour des critères simples.
 
-Commande :
+### Commande :
 
 `python main.py --search "name:Apple"`
 
@@ -56,7 +56,7 @@ Objectif : Générer un rapport exportable (au format CSV) contenant un résumé
 * Réaliste : Le programme génère le rapport en utilisant des requêtes SQL de regroupement pour extraire les informations nécessaires.
 * Temporel : Le rapport est généré en quelques secondes.
 
-Commande :
+### Commande :
 
 `python main.py --report`
 
@@ -71,7 +71,7 @@ Objectif : Permettre la suppression d'articles spécifiques de l'inventaire en u
 * Réaliste : Le système utilise des requêtes SQL basiques pour supprimer les enregistrements de la base de données.
 * Temporel : La suppression se fait en quelques secondes.
 
-Commande :
+### Commande :
 
 `python main.py --delete 3`
 
