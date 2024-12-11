@@ -12,7 +12,8 @@ Objectif : Permettre l'importation de fichiers CSV contenant des données sur le
 * Temporel : Le processus d'importation est réalisé en quelques secondes, en fonction de la taille des fichiers.
 
 Commande :
-python main.py --import_files products.csv
+
+`python main.py --import_files products.csv`
 
 
 # 2. Affichage de l'inventaire
@@ -27,7 +28,7 @@ Objectif : Permettre à l'utilisateur de consulter l'intégralité de l'inventai
 
 Commande :
 
-python main.py --view
+`python main.py --view`
 
 
 # 3. Recherche d'articles par critère
@@ -42,7 +43,7 @@ Objectif : Permettre la recherche d'articles spécifiques dans l'inventaire selo
 
 Commande :
 
-python main.py --search "name:Apple"
+`python main.py --search "name:Apple"`
 
 
 # 4. Génération d'un rapport récapitulatif
@@ -57,7 +58,7 @@ Objectif : Générer un rapport exportable (au format CSV) contenant un résumé
 
 Commande :
 
-python main.py --report
+`python main.py --report`
 
 
 # 5. Suppression d'un article par ID
@@ -72,4 +73,11 @@ Objectif : Permettre la suppression d'articles spécifiques de l'inventaire en u
 
 Commande :
 
-python main.py --delete 3
+`python main.py --delete 3`
+
+
+# Conclusion
+
+Le programme développé permet de répondre à plusieurs besoins critiques d'une entreprise pour gérer son inventaire efficacement. Grâce à des fonctionnalités comme l'importation rapide de fichiers CSV, la consultation de l'inventaire, la recherche de produits, la génération de rapports récapitulatifs et la suppression d'articles, l'entreprise peut maintenir une gestion fluide et bien organisée de ses stocks.
+
+En résumé, ce programme est conçu pour être simple à utiliser, rapide dans son exécution et adaptable aux besoins courants d'une gestion d'inventaire. Ses fonctionnalités sont mesurables, réalisables et permettent une gestion proactive des stocks de manière automatique et sans effort manuel supplémentaire.
