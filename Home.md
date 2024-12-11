@@ -91,7 +91,7 @@ Objectif : Permettre la suppression d'articles spécifiques de l'inventaire en u
 
 Commande :
 
-`python main.py --add_product "Apple 10 1.2 Fruit"`
+`python main.py --add_product "Apple" 10 1.2 "Fruit"`
 
 
 # Conclusion
