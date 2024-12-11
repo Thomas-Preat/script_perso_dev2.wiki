@@ -13,3 +13,18 @@ Objectif : Permettre l'importation de fichiers CSV contenant des données sur le
 
 Commande :
 python main.py --import_files products.csv
+
+
+# 2. Affichage de l'inventaire
+
+Objectif : Permettre à l'utilisateur de consulter l'intégralité de l'inventaire stocké dans la base de données.
+
+* Spécifique : L'utilisateur peut voir tous les articles de l'inventaire, y compris leur nom, quantité, prix et catégorie.
+* Mesurable : Le programme doit afficher chaque produit de l'inventaire sous forme de tableau.
+* Ambitieux : L'affichage doit être rapide, même pour un grand nombre de produits.
+* Réaliste : Le programme utilise des requêtes SQL simples pour récupérer et afficher les données.
+* Temporel : L'affichage de l'inventaire se fait en moins de 2 secondes pour une taille d'inventaire raisonnable.
+
+Commande :
+
+python main.py --view
