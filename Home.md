@@ -5,7 +5,7 @@ Le système de gestion d'inventaire développé a pour but de faciliter l'organi
 
 Objectif : Permettre l'importation de fichiers CSV contenant des données sur les stocks de produits dans la base de données de l'inventaire.
 
-    * Spécifique : L'utilisateur peut importer un ou plusieurs fichiers CSV.
+* Spécifique : L'utilisateur peut importer un ou plusieurs fichiers CSV.
 *     Mesurable : Le système doit importer les fichiers avec succès et enregistrer chaque produit dans la base de données.
 *     Ambitieux : Faciliter l'ajout de nouveaux produits sans entrer manuellement les données.
 *     Réaliste : Le format attendu du fichier CSV est standardisé, ce qui simplifie l'importation.
