@@ -1,5 +1,8 @@
 Travail fait avec l'aide de ChatGPT.
 
+LE RAPPORT D'OUTILS IA SE TROUVE DANS LE WIKI DEPUIS LA PREMIERE SOUMISSION
+REGARDER A DROITE DANS LA TABLE DES MATIERES
+
 [Video Script Perso](https://youtu.be/gvb7ZT7dXh8)
 
 # Résumé des Fonctionnalités du Système de Gestion d'Inventaire
