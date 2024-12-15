@@ -4,6 +4,7 @@ LE RAPPORT D'OUTILS IA SE TROUVE DANS LE WIKI DEPUIS LA PREMIERE SOUMISSION
 REGARDER A DROITE DANS LA TABLE DES MATIERES
 
 [Video Script Perso](https://youtu.be/gvb7ZT7dXh8)
+
 [Deuxieme Soumission](https://youtu.be/argG4dVdYn0)
 
 # Résumé des Fonctionnalités du Système de Gestion d'Inventaire
