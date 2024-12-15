@@ -31,6 +31,8 @@ Dans le cadre du développement du programme de gestion d'inventaire, l'outil pr
 
 - **Gestion des erreurs** : Les suggestions générées par ChatGPT pour la gestion des erreurs étaient parfois insuffisantes ou trop simplistes. Il a fallu compléter ces propositions en ajoutant des vérifications supplémentaires et des traitements d’exception manuellement pour garantir une gestion robuste des erreurs (par exemple, lors de l’importation de fichiers CSV avec des données incorrectes).
 
+- **"Rabbit Hole"** : De temps en temps, ChatGPT se contredisait lui même et entrait dans une sorte de boucle sans fin où il corrigeait une erreur, qui créait une nouvelle erreur, qui elle même était corrigée par une autre erreur etc,... causant parfois de gros problèmes de code à rallonge.
+
 #### **Conclusion**
 
 L’utilisation de ChatGPT a été un atout considérable tout au long du développement du programme de gestion d'inventaire. Il a facilité la génération de code, permis de résoudre rapidement des erreurs et fourni des explications techniques précieuses. Cependant, bien que l’outil soit puissant, il est essentiel de compléter ses suggestions par une analyse humaine pour garantir l’adaptabilité et la robustesse du code, en particulier lorsqu’il s’agit d’implémenter des fonctionnalités complexes ou de gérer des erreurs. 
